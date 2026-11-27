@@ -1,0 +1,28 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #17100a;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+#game {
+  display: block;
+  background: #241a10;
+  border: 3px solid #6b4a2b;
+  border-radius: 6px;
+  box-shadow: 0 0 60px rgba(255, 160, 40, 0.15);
+  max-width: 96vw;
+  max-height: 88vh;
+}
+#hint {
+  color: #c9a06a;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
